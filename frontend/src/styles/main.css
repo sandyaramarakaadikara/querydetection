@@ -627,6 +627,7 @@ body::before {
 .tok-number { color: #c2410c; }
 .tok-symbol { color: #64748b; }
 .tok-aggregate { color: #be185d; }
+.tok-error { color: #b91c1c; text-decoration: wavy underline; }
 
 /* ===== DFA STATE TRANSITIONS ===== */
 .dfa-container {
